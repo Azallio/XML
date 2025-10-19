@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<retakeSystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="retake_system.xsd">
+    
+    <subjects>
+        <subject code="MATH101">Математический анализ</subject>
+        <subject code="PROG202">Программирование</subject>
+        <subject code="WEB303">Веб-технологии</subject>
+        <subject code="DB404">Базы данных</subject>
+    </subjects>
+    
+    <retake id="R001" subjectCode="MATH101">
+        <studentInfo>
+            <firstName>Алексей</firstName>
+            <lastName>Иванов</lastName>
+            <group>ИВТ-21</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2024-01-15</date>
+                <time>10:00</time>
+                <classroom>1-205</classroom>
+            </schedule>
+            <contacts>
+                <contact type="email">petrova@university.edu</contact>
+                <contact type="phone">+7 (495) 123-45-67</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+    
+    <retake id="R002" subjectCode="PROG202">
+        <studentInfo>
+            <firstName>Мария</firstName>
+            <lastName>Сидорова</lastName>
+            <group>ИВТ-22</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2024-01-16</date>
+                <time>14:00</time>
+                <classroom>2-301</classroom>
+            </schedule>
+            <contacts>
+                <contact type="email">kozlov@university.edu</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+    
+    <retake id="R003" subjectCode="WEB303">
+        <studentInfo>
+            <firstName>Сергей</firstName>
+            <lastName>Петров</lastName>
+            <group>ИВТ-21</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2024-01-17</date>
+                <time>09:00</time>
+                <classroom>1-104</classroom>
+            </schedule>
+            <contacts>
+                <contact type="phone">+7 (495) 234-56-78</contact>
+                <contact type="email">smirnov@university.edu</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+    
+    <retake id="R004" subjectCode="MATH101">
+        <studentInfo>
+            <firstName>Анна</firstName>
+            <lastName>Козлова</lastName>
+            <group>ИВТ-23</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2024-01-18</date>
+                <time>11:30</time>
+                <classroom>1-205</classroom>
+            </schedule>
+            <contacts>
+                <contact type="email">petrova@university.edu</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+    
+    <retake id="R005" subjectCode="DB404">
+        <studentInfo>
+            <firstName>Дмитрий</firstName>
+            <lastName>Волков</lastName>
+            <group>ИВТ-22</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2024-01-19</date>
+                <time>15:00</time>
+                <classroom>2-405</classroom>
+            </schedule>
+            <contacts>
+                <contact type="email">ivanova@university.edu</contact>
+                <contact type="phone">+7 (495) 345-67-89</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+    
+    <retake id="R006" subjectCode="PROG202">
+        <studentInfo>
+            <firstName>Елена</firstName>
+            <lastName>Морозова</lastName>
+            <group>ИВТ-21</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2024-01-20</date>
+                <time>13:00</time>
+                <classroom>2-301</classroom>
+            </schedule>
+            <contacts>
+                <contact type="email">kozlov@university.edu</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+    
+</retakeSystem>
