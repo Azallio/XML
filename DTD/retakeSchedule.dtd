@@ -1,0 +1,17 @@
+<!ELEMENT retakeSchedule (subjects, sessions)>
+<!ELEMENT subjects (subject+)>
+<!ELEMENT sessions (session+)>
+
+<!ELEMENT subject (title, teacher)>
+<!ATTLIST subject id ID #REQUIRED>
+
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT teacher (#PCDATA)>
+
+<!ELEMENT session (date, time)>
+<!ATTLIST session 
+    number CDATA #REQUIRED
+    subjectId IDREF #REQUIRED>
+
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT time (#PCDATA)>

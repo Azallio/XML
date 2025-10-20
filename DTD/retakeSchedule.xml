@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE retakeSchedule SYSTEM "retakeSchedule.dtd">
+<retakeSchedule>
+    <subjects>
+        <subject id="math101">
+            <title>Математический анализ</title>
+            <teacher>Иванов Иван Иванович</teacher>
+        </subject>
+        <subject id="phys201">
+            <title>Физика</title>
+            <teacher>Петрова Мария Сергеевна</teacher>
+        </subject>
+        <subject id="prog301">
+            <title>Программирование</title>
+            <teacher>Сидоров Алексей Викторович</teacher>
+        </subject>
+        <subject id="db401">
+            <title>Базы данных</title>
+            <teacher>Козлова Елена Дмитриевна</teacher>
+        </subject>
+    </subjects>
+    
+    <sessions>
+        <session number="1" subjectId="math101">
+            <date>2025-10-25</date>
+            <time>10:00</time>
+        </session>
+        <session number="2" subjectId="phys201">
+            <date>2025-10-26</date>
+            <time>14:00</time>
+        </session>
+        <session number="3" subjectId="prog301">
+            <date>2025-10-27</date>
+            <time>09:00</time>
+        </session>
+        <session number="4" subjectId="db401">
+            <date>2025-10-28</date>
+            <time>11:30</time>
+        </session>
+        <session number="5" subjectId="math101">
+            <date>2025-11-02</date>
+            <time>10:00</time>
+        </session>
+    </sessions>
+</retakeSchedule>

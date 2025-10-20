@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<retakeSystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="retakeSystem.xsd">
+
+    <!-- Список учебных предметов -->
+    <subjects>
+        <subject code="MATH101">Математический анализ</subject>
+        <subject code="PHYS201">Физика</subject>
+        <subject code="CS150">Программирование</subject>
+    </subjects>
+
+    <!-- Запись о пересдаче 1 -->
+    <retake id="R001" subjectCode="MATH101">
+        <studentInfo>
+            <firstName>Иван</firstName>
+            <lastName>Петров</lastName>
+            <group>IVT-21</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2025-10-25</date>
+                <time>10:00</time>
+                <classroom>1-205</classroom>
+            </schedule>
+            <contacts>
+                <contact type="email">ivanov@university.edu</contact>
+                <contact type="phone">+7-916-123-4567</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+
+    <!-- Запись о пересдаче 2 -->
+    <retake id="R002" subjectCode="MATH101">
+        <studentInfo>
+            <firstName>Мария</firstName>
+            <lastName>Смирнова</lastName>
+            <group>ИВТ-21</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <classroom>1-205</classroom>
+                <time>10:30</time>
+                <date>2025-10-25</date>
+            </schedule>
+            <contacts>
+                <contact type="email">ivanov@university.edu</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+
+    <!-- Запись о пересдаче 3 -->
+    <retake id="R003" subjectCode="PHYS201">
+        <studentInfo>
+            <firstName>Алексей</firstName>
+            <lastName>Козлов</lastName>
+            <group>ФИОТ-22</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <date>2025-10-26</date>
+                <classroom>2-101</classroom>
+                <time>14:00</time>
+            </schedule>
+            <contacts>
+                <contact type="phone">+7-903-987-6543</contact>
+                <contact type="email">petrov.physics@university.edu</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+
+    <!-- Запись о пересдаче 4 -->
+    <retake id="R004" subjectCode="CS150">
+        <studentInfo>
+            <firstName>Елена</firstName>
+            <lastName>Волкова</lastName>
+            <group>ИВТ-21</group>
+        </studentInfo>
+        <examDetails>
+            <schedule>
+                <time>16:00</time>
+                <date>2025-10-27</date>
+                <classroom>3-305</classroom>
+            </schedule>
+            <contacts>
+                <contact>sidorov@university.edu</contact>
+                <contact type="phone">+7-925-555-1234</contact>
+            </contacts>
+        </examDetails>
+    </retake>
+</retakeSystem>

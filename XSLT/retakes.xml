@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<retakes>
+    <retake id="R1">
+        <subject>Математический анализ</subject>
+        <student>Иванов А.С.</student>
+        <teacher>Петрова Е.В.</teacher>
+        <topics>
+            <topic>Пределы</topic>
+            <topic>Производные</topic>
+            <topic>Интегралы</topic>
+        </topics>
+        <date>2024-01-15</date>
+    </retake>
+    <retake id="R2">
+        <subject>Программирование</subject>
+        <student>Сидорова М.И.</student>
+        <teacher>Козлов Д.Н.</teacher>
+        <topics>
+            <topic>ООП</topic>
+            <topic>XML</topic>
+            <topic>Базы данных</topic>
+        </topics>
+        <date>2024-01-16</date>
+    </retake>
+    <retake id="R3">
+        <subject>Веб-технологии</subject>
+        <student>Петров С.К.</student>
+        <teacher>Петрова Е.В.</teacher>
+        <topics>
+            <topic>HTML</topic>
+            <topic>CSS</topic>
+            <topic>XML</topic>
+            <topic>XSLT</topic>
+        </topics>
+        <date>2024-01-17</date>
+    </retake>
+    <retake id="R4">
+        <subject>Базы данных</subject>
+        <student>Козлова А.Д.</student>
+        <teacher>Петрова Е.В.</teacher>
+        <topics>
+            <topic>SQL</topic>
+            <topic>Нормализация</topic>
+            <topic>XML</topic>
+        </topics>
+        <date>2024-01-18</date>
+    </retake>
+</retakes>
